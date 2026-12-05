@@ -61,7 +61,7 @@ windows-sys = "0.61.2"
 
 wgpu-hal = "30.0.1"
 ash = { version = "0.38", default-features = false, features = ["std"] }
-wgpu-types = "30.0.1"
+wgpu-types = "31.0.0"
 objc2-metal = { version = "0.3.2", default-features = false, features = ["MTLDevice"] }
 
 [package]
