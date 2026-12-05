@@ -59,7 +59,7 @@ winresource = "0.1.31"
 winit = { version = "0.30.13", default-features = false }
 windows-sys = "0.61.2"
 
-wgpu-hal = "30.0.1"
+wgpu-hal = "31.0.0"
 ash = { version = "0.38", default-features = false, features = ["std"] }
 wgpu-types = "30.0.1"
 objc2-metal = { version = "0.3.2", default-features = false, features = ["MTLDevice"] }
