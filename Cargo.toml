@@ -57,7 +57,7 @@ unicode-normalization = "0.1.25"
 instant = "0.1"
 winresource = "0.1.31"
 winit = { version = "0.30.13", default-features = false }
-windows-sys = "0.61.2"
+windows-sys = "0.101.0"
 
 wgpu-hal = "30.0.1"
 ash = { version = "0.38", default-features = false, features = ["std"] }
